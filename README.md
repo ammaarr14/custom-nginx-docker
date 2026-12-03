@@ -23,21 +23,18 @@ nginx-project/
 ## Build the Docker Image
 
 ```bash
-docker build -t ammaar-nginx:v1 .
+docker build -t ammaar-nginx:v2 .
 ```
 
 ## Run the Container
 
 ```bash
-docker run -d \
-  --name my-website \
-  -p 8080:80 \
-  ammaar-nginx:v1
+docker run -d --name my-website -p 9090:80 ammaar-nginx:v2
 ```
 
 Visit the website at:
 
-http://localhost:8080
+http://localhost:9090
 
 ## Useful Docker Commands
 
